@@ -9,6 +9,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent
 DESKTOP = Path('C:/Users/Yan/Desktop')
 items = {
+ 'project-36': ('C:/Users/Yan/AppData/Local/Temp/opencode/pomogi-screenshot-source', 'index.html'),
  'project-6': ('PiuPiu/babyhotline', 'index.html'),
  'project-19': ('D:/MyGos', 'index.html'),
  'project-20': ('PiuPiu/verity-desktop/dist', 'index.html'),
@@ -20,6 +21,9 @@ items = {
  'project-35': ('TABLEGAMES2D', 'index.html'),
 }
 projects = json.loads((ROOT/'projects.json').read_text(encoding='utf-8'))
+import sys
+if len(sys.argv)>1:
+    items={key:value for key,value in items.items() if key in sys.argv[1:]}
 with sync_playwright() as p:
     browser = p.chromium.launch(args=['--mute-audio'])
     for id, (folder, filename) in items.items():

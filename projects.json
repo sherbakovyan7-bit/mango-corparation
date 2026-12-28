@@ -259,8 +259,8 @@
     ],
     "images": [
       {
-        "src": "images/project-10-cover.svg",
-        "caption": "Gazyava — текстовая обложка каталога, не изображение интерфейса или игрового процесса."
+        "src": "images/gazyava.png",
+        "caption": "Gazyava 3.328 — настоящее главное меню EXE с чистым профилем, без личных миров."
       }
     ],
     "article": {
@@ -332,8 +332,8 @@
     ],
     "images": [
       {
-        "src": "images/project-13-cover.svg",
-        "caption": "VirtualFly — текстовая обложка каталога, не изображение интерфейса или игрового процесса."
+        "src": "images/virtualfly.png",
+        "caption": "VirtualFly — кадр настоящей модели NeuroMechFly, отрисованный MuJoCo из локального проекта; не модель мозга."
       }
     ],
     "article": {
@@ -470,8 +470,8 @@
     ],
     "images": [
       {
-        "src": "images/project-18-0.png",
-        "caption": "Иконка приложения ИИ-Союз — не скриншот интерфейса"
+        "src": "images/ai-soyuz-interface.png",
+        "caption": "ИИ-Союз — интерфейс существующей EXE-сборки с чистым профилем и демонстрационными участниками, без личных чатов."
       }
     ],
     "article": {
@@ -544,8 +544,8 @@
     ],
     "images": [
       {
-        "src": "images/project-21-cover.svg",
-        "caption": "Device Market — текстовая обложка каталога, не изображение интерфейса или игрового процесса."
+        "src": "images/device-market.png",
+        "caption": "Device Market — интерфейс локального Godot-прототипа 0.1; не подтверждение удалённого подключения."
       }
     ],
     "article": {
@@ -617,8 +617,8 @@
     ],
     "images": [
       {
-        "src": "images/project-24-cover.svg",
-        "caption": "Mango Office Tycoon — текстовая обложка каталога, не изображение интерфейса или игрового процесса."
+        "src": "images/office-tycoon.png",
+        "caption": "Mango Office Tycoon — настоящий стартовый экран EXE, запущенного без личного сохранения."
       }
     ],
     "article": {
@@ -669,8 +669,8 @@
     ],
     "images": [
       {
-        "src": "images/project-26-cover.svg",
-        "caption": "Развивайка — текстовая обложка каталога, не изображение интерфейса или игрового процесса."
+        "src": "images/razvivayka.png",
+        "caption": "Развивайка — главное меню Windows-сборки с чистым профилем."
       }
     ],
     "article": {
@@ -821,8 +821,8 @@
     "links": [],
     "images": [
       {
-        "src": "images/project-33-cover.svg",
-        "caption": "Русский Питон / OneScript — текстовая обложка каталога, не изображение интерфейса или игрового процесса."
+        "src": "images/russianpython.png",
+        "caption": "Русский Питон — настоящее окно редактора со стартовым примером."
       }
     ],
     "article": {
@@ -884,8 +884,8 @@
     "links": [],
     "images": [
       {
-        "src": "images/project-36-cover.svg",
-        "caption": "Помоги семьям — текстовая обложка каталога, не изображение интерфейса или игрового процесса."
+        "src": "images/project-36-interface.png",
+        "caption": "Помоги семьям — локальный предпросмотр настоящих шаблонов проекта с пустыми данными. Не действующий публичный сервис."
       }
     ],
     "article": {
