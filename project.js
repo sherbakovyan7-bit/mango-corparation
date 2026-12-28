@@ -16,12 +16,17 @@ async function showProject() {
     }
     for (const link of project.links) {
       const destination = new URL(link.url, location.href);
-      if (destination.hostname === "github.com" && !destination.pathname.includes("/releases/download/")) continue;
+      if (destination.hostname === "github.com" || destination.hostname.endsWith(".github.com")) continue;
       const a = document.createElement("a");
       a.href = link.url;
       a.textContent = link.text;
       a.className = "button";
       document.getElementById("actions").append(a);
+    }
+    if (project.downloadNotice) {
+      const notice = document.createElement("p");
+      notice.textContent = project.downloadNotice;
+      document.getElementById("actions").append(notice);
     }
     if (project.article) {
       const heading = document.createElement("h2");
