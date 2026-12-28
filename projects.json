@@ -175,7 +175,12 @@
         "text": "↓ Скачать Windows · ZIP"
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "src": "images/mansik.png",
+        "caption": "Mansik: настоящий кадр локального игрового мира из исходного проекта"
+      }
+    ],
     "article": {
       "title": "От редактора к собственному миру",
       "paragraphs": [
@@ -197,7 +202,12 @@
         "text": "↓ Скачать Windows · ZIP"
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "src": "images/timber-usa.png",
+        "caption": "Timber USA: настоящий кадр сцены лесовоза из исходного проекта"
+      }
+    ],
     "article": {
       "title": "Одна доставка за другой",
       "paragraphs": [
@@ -267,7 +277,12 @@
         "text": "Открыть сайт →"
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "src": "images/mostor.png",
+        "caption": "Mostor: публичная стартовая страница, без входа в аккаунт"
+      }
+    ],
     "article": {
       "title": "Mostor: состояние проекта",
       "paragraphs": [
@@ -367,7 +382,12 @@
         "text": "Открыть сайт →"
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "src": "images/rango.png",
+        "caption": "Rango: публичный демонстрационный интерфейс школы"
+      }
+    ],
     "article": {
       "title": "Rango: состояние проекта",
       "paragraphs": [
