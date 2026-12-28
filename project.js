@@ -23,6 +23,17 @@ async function showProject() {
       a.className = "button";
       document.getElementById("actions").append(a);
     }
+    if (project.article) {
+      const heading = document.createElement("h2");
+      heading.textContent = project.article.title;
+      const container = document.getElementById("description");
+      container.append(heading);
+      for (const text of project.article.paragraphs) {
+        const paragraph = document.createElement("p");
+        paragraph.textContent = text;
+        container.append(paragraph);
+      }
+    }
     for (const image of project.images) {
       const figure = document.createElement("figure");
       const a = document.createElement("a");
