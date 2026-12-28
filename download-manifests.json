@@ -1,0 +1,82 @@
+{
+  "project-2": {
+    "name": "После закрытия",
+    "filename": "After-Closing-v0.42.0.exe",
+    "size": 126495867,
+    "sha256": "9209d2dffff36a25114b4415d5bde2252ec0b0d917a8bd846bea007f53413480",
+    "parts": [
+      {
+        "url": "downloads/project-2/part-01.bin",
+        "size": 50331648
+      },
+      {
+        "url": "downloads/project-2/part-02.bin",
+        "size": 50331648
+      },
+      {
+        "url": "downloads/project-2/part-03.bin",
+        "size": 25832571
+      }
+    ]
+  },
+  "project-20": {
+    "name": "Verity Desktop",
+    "filename": "Verity-Desktop-v0.9.5.exe",
+    "size": 111095356,
+    "sha256": "20cf97cd61cb5d3542122437721da59d1f777016a555400adb27e8aa536df66a",
+    "parts": [
+      {
+        "url": "downloads/project-20/part-01.bin",
+        "size": 50331648
+      },
+      {
+        "url": "downloads/project-20/part-02.bin",
+        "size": 50331648
+      },
+      {
+        "url": "downloads/project-20/part-03.bin",
+        "size": 10432060
+      }
+    ]
+  },
+  "project-23": {
+    "name": "Mechanisms",
+    "filename": "Mechanisms-v0.2.2.exe",
+    "size": 111075881,
+    "sha256": "d5577bfc40851b31df6935bd76be6a7ce8814be5df7f4a480c79e620b3de5478",
+    "parts": [
+      {
+        "url": "downloads/project-23/part-01.bin",
+        "size": 50331648
+      },
+      {
+        "url": "downloads/project-23/part-02.bin",
+        "size": 50331648
+      },
+      {
+        "url": "downloads/project-23/part-03.bin",
+        "size": 10412585
+      }
+    ]
+  },
+  "project-25": {
+    "name": "AUCH",
+    "filename": "AUCH-v0.1.4.exe",
+    "size": 111029511,
+    "sha256": "b4a42ec7453abbe3ed8c131d5e649de90b2f7a1a4b3d0a296c1bd4a24d75e642",
+    "parts": [
+      {
+        "url": "downloads/project-25/part-01.bin",
+        "size": 50331648
+      },
+      {
+        "url": "downloads/project-25/part-02.bin",
+        "size": 50331648
+      },
+      {
+        "url": "downloads/project-25/part-03.bin",
+        "size": 10366215
+      }
+    ]
+  }
+}
