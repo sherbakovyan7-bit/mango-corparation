@@ -1,7 +1,7 @@
 "use strict";
 async function showProject() {
   try {
-    const response = await fetch("projects.json?v=no-github-2", { cache: "no-store" });
+    const response = await fetch("projects.json?v=local-downloads-1", { cache: "no-store" });
     if (!response.ok) throw new Error("Каталог временно недоступен.");
     const projects = await response.json();
     const id = new URLSearchParams(location.search).get("id");
@@ -19,6 +19,7 @@ async function showProject() {
       if (destination.hostname === "github.com" || destination.hostname.endsWith(".github.com")) continue;
       const a = document.createElement("a");
       a.href = link.url;
+      if (link.url.startsWith("downloads/")) a.download = "";
       a.textContent = link.text;
       a.className = "button";
       document.getElementById("actions").append(a);
