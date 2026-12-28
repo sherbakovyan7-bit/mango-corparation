@@ -1,0 +1,545 @@
+[
+  {
+    "id": "project-1",
+    "name": "Piu Piu / SECTOR07",
+    "description": [
+      "Piu Piu — тот же проект, который выпускался под названием SECTOR07. Отряды, техника и разные карты. Windows-сборка 3.62-fix."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/sector07/releases/download/v3.62-fix/SECTOR-07-v3.62-fix.exe",
+        "text": "↓ Скачать"
+      }
+    ],
+    "images": [
+      {
+        "src": "images/project-1-0.png",
+        "caption": "Архивный кадр SECTOR07 2.86 — поезд; не версия 3.62-fix"
+      }
+    ]
+  },
+  {
+    "id": "project-2",
+    "name": "После закрытия",
+    "description": [
+      "Пустые галереи Meridian и странные встречи. Фан-игра, не официальный проект Kane Pixels."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/after-closing/releases/download/v0.42.0/After-Closing-v0.42.0.zip",
+        "text": "↓ Скачать"
+      }
+    ],
+    "images": [
+      {
+        "src": "images/project-2-0.png",
+        "caption": "Кадр из «После закрытия» 0.42.0 — Meridian"
+      }
+    ]
+  },
+  {
+    "id": "project-3",
+    "name": "Candy",
+    "description": [
+      "Подвальный магазин, продавец и конфеты, которые не всегда проходят бесследно."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/candy/releases/download/v0.3.0/Candy-Menu.exe",
+        "text": "↓ Скачать"
+      }
+    ],
+    "images": [
+      {
+        "src": "images/project-3-0.png",
+        "caption": "Продавец и конфеты"
+      },
+      {
+        "src": "images/project-3-1.png",
+        "caption": "Магазин Candy"
+      },
+      {
+        "src": "images/project-3-2.png",
+        "caption": "Выбор стаканчика"
+      }
+    ]
+  },
+  {
+    "id": "project-4",
+    "name": "Man Adventure",
+    "description": [
+      "1030 уровней с ловушками. Сохранение прогресса и экспериментальная игра вдвоём по IP."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/man-adventure/releases/download/v1.0.0/ManAdventure-Online.exe",
+        "text": "↓ Скачать"
+      }
+    ],
+    "images": [
+      {
+        "src": "images/project-4-0.png",
+        "caption": "Одиночная игра"
+      },
+      {
+        "src": "images/project-4-1.png",
+        "caption": "Хост с подключённым игроком — тест на одном ПК"
+      },
+      {
+        "src": "images/project-4-2.png",
+        "caption": "Уровень 18"
+      }
+    ]
+  },
+  {
+    "id": "project-5",
+    "name": "Bloody Blocks",
+    "description": [
+      "Фигуры на поле 8×8, очистка строк и столбцов. Не помещается фигура — лишние клетки можно отрезать. Стилизованные брызги и растущие красные пятна отключаются в настройке эффектов. Без анатомии.",
+      "Автотесты готового EXE прошли. Полная ручная проверка интерфейса не выполнена."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/blocks-soyuz-v1/BloodyBlocks-Windows.zip",
+        "text": "↓ Скачать Windows · ZIP"
+      },
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/tag/blocks-soyuz-v1",
+        "text": "Описание выпуска →"
+      }
+    ],
+    "images": [
+      {
+        "src": "images/bloody-blocks.png",
+        "caption": "Настоящий кадр Bloody Blocks: поле и лоток фигур; демонстрационная раскладка"
+      }
+    ]
+  },
+  {
+    "id": "project-6",
+    "name": "Baby Hotline",
+    "description": [
+      "Проект из нашей коллекции. Актуальная игровая сборка и доступность сайта здесь пока не проверены."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/babyhotline",
+        "text": "Репозиторий →"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-7",
+    "name": "Mansik",
+    "description": [
+      "3D-песочница с редактором миров. Версия 0.2 с гостевым режимом и локальным прототипом аккаунтов и чата.",
+      "Для локальных аккаунтов нужен Python 3.12+ и Start-Server.cmd из архива. Это не интернет-платформа. Для гостевого режима сервер не требуется."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/six-projects-v1/Mansik.zip",
+        "text": "↓ Скачать Windows · ZIP"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-8",
+    "name": "Timber USA",
+    "description": [
+      "Лесовоз, погрузка брёвен и доставка. Нативный low-poly 3D-прототип для Windows.",
+      "Инструкция включена. Переносимость на другой ПК пока не проверена."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/six-projects-v1/TimberUSA.zip",
+        "text": "↓ Скачать Windows · ZIP"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-9",
+    "name": "MedPulse",
+    "description": [
+      "Медицинская игра. В скачивание включена существующая 2D-сборка MedPulse v4, не отдельный 3D-атлас. Не медицинский инструмент.",
+      "Полная функциональная проверка этой сборки не выполнена."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/six-projects-v1/MedPulse.zip",
+        "text": "↓ Скачать Windows · ZIP"
+      }
+    ],
+    "images": [
+      {
+        "src": "images/project-9-0.png",
+        "caption": "Существующий предпросмотр MedPulse; соответствие версии v4 не подтверждено"
+      }
+    ]
+  },
+  {
+    "id": "project-10",
+    "name": "Gazyava",
+    "description": [
+      "Игра с отдельным сайтом и опубликованными выпусками. Последний найденный релиз — 3.328. Запуск этой сборки здесь не проверялся."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/Gazyava/releases/download/v3.328/Gazyava-v3.328.exe",
+        "text": "↓ Скачать Windows"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-11",
+    "name": "Mostor",
+    "description": [
+      "Прототип социальной сети: публикации, сообщения и звонки. Есть веб-адрес, но вход и работа облачных функций пока не проверены. Отдельного опубликованного EXE-релиза не найдено."
+    ],
+    "links": [
+      {
+        "url": "https://sherbakovyan7-bit.github.io/Mostor/",
+        "text": "Открыть сайт →"
+      },
+      {
+        "url": "https://github.com/sherbakovyan7-bit/Mostor",
+        "text": "Репозиторий"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-12",
+    "name": "MangoStore",
+    "description": [
+      "В найденных папках пока только кэши. Исходники и установщик ещё не найдены, поэтому скачивание временно недоступно."
+    ],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "project-13",
+    "name": "VirtualFly",
+    "description": [
+      "Комплект ручной установки FlyGym: нужны Python, зависимости и геометрия. Не portable-приложение и не полноценная модель мозга."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/lab-v1/VirtualFly.zip",
+        "text": "↓ Скачать комплект"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-14",
+    "name": "Asap",
+    "description": [
+      "Asap Lite 0.6: экспериментальный клиент. Нужны Ollama и qwen2.5:1.5b. Голосовые зависимости не включены. Причина прежнего зависания не установлена."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/lab-v1/Asap.zip",
+        "text": "↓ Скачать клиент"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-15",
+    "name": "SchoolInk",
+    "description": [
+      "Windows-игра с распознаванием цифр. Архив содержит приложение и необходимые образцы digits.bin."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/lab-v1/SchoolInk.zip",
+        "text": "↓ Скачать ZIP"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-16",
+    "name": "Rango",
+    "description": [
+      "Образовательный веб-проект."
+    ],
+    "links": [
+      {
+        "url": "https://sherbakovyan7-bit.github.io/rango/",
+        "text": "Открыть сайт →"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-17",
+    "name": "Emulator68",
+    "description": [
+      "Windows-оболочка для эмуляторов RetroArch / libretro. Доступны исходники и скрипты сборки, не готовая portable-версия. Сторонние движки и запуск на другом ПК требуют отдельной проверки.",
+      "Для сборки нужны инструменты разработки и интернет. Движки, игры, BIOS и Android SDK в ZIP не включены."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/emulator68-source-v1/Emulator68-source.zip",
+        "text": "↓ Скачать исходники ZIP"
+      },
+      {
+        "url": "emulator68-guide.md",
+        "text": "Инструкция"
+      },
+      {
+        "url": "emulator68-components.md",
+        "text": "Компоненты и лицензии"
+      },
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/tag/emulator68-source-v1",
+        "text": "Описание выпуска →"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-18",
+    "name": "ИИ-Союз",
+    "description": [
+      "Приложение для обсуждений между настраиваемыми ИИ-участниками. Есть демонстрационный режим; для настоящих ответов требуется настройка провайдера или локального сервиса. Внешние API могут быть платными.",
+      "Существующая сборка без пересборки. Запуск и провайдеры пока не проверены. Для окна может потребоваться WebView2. Личные настройки и история отдельно не публикуются."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/blocks-soyuz-v1/AI-Soyuz.exe",
+        "text": "↓ Скачать Windows · EXE"
+      },
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/tag/blocks-soyuz-v1",
+        "text": "Описание выпуска →"
+      }
+    ],
+    "images": [
+      {
+        "src": "images/project-18-0.png",
+        "caption": "Иконка приложения ИИ-Союз — не скриншот интерфейса"
+      }
+    ]
+  },
+  {
+    "id": "project-19",
+    "name": "MyGos",
+    "description": [
+      "Учебный локальный городской портал. Файлы найдены; четыре JavaScript-модуля прошли проверку синтаксиса. Интерфейс и внешние карты ещё не проверены. Это не государственный сервис."
+    ],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "project-20",
+    "name": "Verity Desktop",
+    "description": [
+      "Настольный ИИ-помощник. Доступна существующая Windows-сборка 0.9.5. Для ответов требуется настройка провайдера или локальной модели. Запуск этой сборки, голос и внешние API пока не проверены."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/verity-v0.9.5/Verity-Desktop-v0.9.5.exe",
+        "text": "↓ Скачать Windows · 0.9.5"
+      },
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/tag/verity-v0.9.5",
+        "text": "Описание выпуска →"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-21",
+    "name": "Device Market",
+    "description": [
+      "Сайт открывается, локальный Godot-прототип загружается без ошибок. На сайте указано, что публичный сервер недоступен; реальное удалённое подключение не подтверждено."
+    ],
+    "links": [
+      {
+        "url": "https://sherbakovyan7-bit.github.io/device-market/",
+        "text": "Открыть демоверсию →"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-22",
+    "name": "Desktop Pet",
+    "description": [
+      "В публичном репозитории найдены только README и лицензия. Готовых релизов и сайта Pages нет. Запускаемая версия пока не найдена."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/desktop_pet",
+        "text": "Репозиторий →"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-23",
+    "name": "Mechanisms",
+    "description": [
+      "Симулятор механизмов. Доступна существующая Windows-сборка 0.2.2. Полноценная работа окна и симуляции пока не подтверждена."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/six-projects-v1/Mechanisms-v0.2.2.exe",
+        "text": "↓ Скачать Windows · EXE"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-24",
+    "name": "Mango Office Tycoon",
+    "description": [
+      "Локальный тайкун. Существующая Windows-сборка без личного сохранения. Запуск на другом ПК пока не проверен."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/six-projects-v1/MangoOfficeTycoon.zip",
+        "text": "↓ Скачать Windows · ZIP"
+      },
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-office-tycoon",
+        "text": "Репозиторий →"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-25",
+    "name": "AUCH",
+    "description": [
+      "3D-песочница. Доступна Electron-версия 0.1.4 для Windows, не отдельный Godot-проект. Полная функциональная проверка не выполнена."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/six-projects-v1/AUCH-v0.1.4.zip",
+        "text": "↓ Скачать Windows · ZIP"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-26",
+    "name": "Развивайка",
+    "description": [
+      "Упражнения на реакцию, внимание, устный счёт, логику и скорость. Предусмотрены физкультурные режимы с камерой. Доступна существующая Windows-сборка; её работа на другом ПК и камера не проверены."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/catalog-v1/Razvivayka.exe",
+        "text": "↓ Скачать Windows"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-27",
+    "name": "Monsor",
+    "description": [
+      "3D-симулятор пункта выдачи и склада на Godot. Приём коробок, заказы и улучшения склада. Найдена сборка 0.9.0; полный игровой цикл этой версии не проверен. Не связан с социальной сетью Mostor."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/catalog-v1/Monsor-v0.9.0.zip",
+        "text": "↓ Скачать ZIP"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "project-28",
+    "name": "Мягкая студия / animation-studio",
+    "description": [
+      "Редактор кадров анимации со слоями и монтажом. Найдена документация версии 0.6. Комплект распространения ещё не проверен."
+    ],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "project-29",
+    "name": "Клиника — первая смена",
+    "description": [
+      "3D-игра о работе врача. Найдена документация версии 0.1.0. Работа сборки пока не проверена."
+    ],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "project-30",
+    "name": "Эконом-радар",
+    "description": [
+      "Локальный веб-проект с экономическими данными и Python-сервером. Внешние источники и актуальность данных не проверены."
+    ],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "project-31",
+    "name": "HOUSE++",
+    "description": [
+      "Веб-прототип 3D-строительства и ремонта. Доступность самостоятельной сборки не подтверждена."
+    ],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "project-32",
+    "name": "Неверно / Не тот кадр",
+    "description": [
+      "Godot-проект из папки Nwas, в документации указан WrongFrame.exe. Запуск и комплект пока не проверены."
+    ],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "project-33",
+    "name": "Русский Питон / OneScript",
+    "description": [
+      "Редактор с русскими ключевыми словами, преобразуемыми в Python. Требования и готовая сборка ещё проверяются."
+    ],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "project-34",
+    "name": "Shaurma333",
+    "description": [
+      "3D-игра о ночной придорожной шаурмичной на Godot. Найдены исходники и сведения об авторах моделей. Сборка и игровой цикл пока не проверены."
+    ],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "project-35",
+    "name": "Table Club / TABLEGAMES2D",
+    "description": [
+      "Коллекция настольных игр. Документация требует распространять всю папку приложения, а не один EXE. Комплект ещё не проверен."
+    ],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "project-36",
+    "name": "Помоги семьям",
+    "description": [
+      "Найден GitHub-репозиторий. Назначение, актуальное состояние и сборка требуют проверки."
+    ],
+    "links": [
+      {
+        "url": "https://github.com/sherbakovyan7-bit/pomogi-semyam",
+        "text": "Репозиторий"
+      }
+    ],
+    "images": []
+  }
+]
