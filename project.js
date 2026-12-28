@@ -15,6 +15,8 @@ async function showProject() {
       document.getElementById("description").append(paragraph);
     }
     for (const link of project.links) {
+      const destination = new URL(link.url, location.href);
+      if (destination.hostname === "github.com" && !destination.pathname.includes("/releases/download/")) continue;
       const a = document.createElement("a");
       a.href = link.url;
       a.textContent = link.text;

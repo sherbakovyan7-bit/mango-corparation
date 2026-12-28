@@ -102,10 +102,6 @@
       {
         "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/blocks-soyuz-v1/BloodyBlocks-Windows.zip",
         "text": "↓ Скачать Windows · ZIP"
-      },
-      {
-        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/tag/blocks-soyuz-v1",
-        "text": "Описание выпуска →"
       }
     ],
     "images": [
@@ -121,12 +117,7 @@
     "description": [
       "Проект из нашей коллекции. Актуальная игровая сборка и доступность сайта здесь пока не проверены."
     ],
-    "links": [
-      {
-        "url": "https://github.com/sherbakovyan7-bit/babyhotline",
-        "text": "Репозиторий →"
-      }
-    ],
+    "links": [],
     "images": []
   },
   {
@@ -203,10 +194,6 @@
       {
         "url": "https://sherbakovyan7-bit.github.io/Mostor/",
         "text": "Открыть сайт →"
-      },
-      {
-        "url": "https://github.com/sherbakovyan7-bit/Mostor",
-        "text": "Репозиторий"
       }
     ],
     "images": []
@@ -295,10 +282,6 @@
       {
         "url": "emulator68-components.md",
         "text": "Компоненты и лицензии"
-      },
-      {
-        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/tag/emulator68-source-v1",
-        "text": "Описание выпуска →"
       }
     ],
     "images": []
@@ -314,10 +297,6 @@
       {
         "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/blocks-soyuz-v1/AI-Soyuz.exe",
         "text": "↓ Скачать Windows · EXE"
-      },
-      {
-        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/tag/blocks-soyuz-v1",
-        "text": "Описание выпуска →"
       }
     ],
     "images": [
@@ -346,10 +325,6 @@
       {
         "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/verity-v0.9.5/Verity-Desktop-v0.9.5.exe",
         "text": "↓ Скачать Windows · 0.9.5"
-      },
-      {
-        "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/tag/verity-v0.9.5",
-        "text": "Описание выпуска →"
       }
     ],
     "images": []
@@ -374,12 +349,7 @@
     "description": [
       "В публичном репозитории найдены только README и лицензия. Готовых релизов и сайта Pages нет. Запускаемая версия пока не найдена."
     ],
-    "links": [
-      {
-        "url": "https://github.com/sherbakovyan7-bit/desktop_pet",
-        "text": "Репозиторий →"
-      }
-    ],
+    "links": [],
     "images": []
   },
   {
@@ -406,10 +376,6 @@
       {
         "url": "https://github.com/sherbakovyan7-bit/mango-corparation/releases/download/six-projects-v1/MangoOfficeTycoon.zip",
         "text": "↓ Скачать Windows · ZIP"
-      },
-      {
-        "url": "https://github.com/sherbakovyan7-bit/mango-office-tycoon",
-        "text": "Репозиторий →"
       }
     ],
     "images": []
@@ -534,12 +500,7 @@
     "description": [
       "Найден GitHub-репозиторий. Назначение, актуальное состояние и сборка требуют проверки."
     ],
-    "links": [
-      {
-        "url": "https://github.com/sherbakovyan7-bit/pomogi-semyam",
-        "text": "Репозиторий"
-      }
-    ],
+    "links": [],
     "images": []
   }
 ]
