@@ -1,7 +1,7 @@
 "use strict";
 async function showProject() {
   try {
-    const response = await fetch("projects.json");
+    const response = await fetch("projects.json?v=no-github-2", { cache: "no-store" });
     if (!response.ok) throw new Error("Каталог временно недоступен.");
     const projects = await response.json();
     const id = new URLSearchParams(location.search).get("id");
