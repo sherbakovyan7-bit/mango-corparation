@@ -465,13 +465,13 @@
     ],
     "links": [
       {
-        "url": "downloads/AI-Soyuz.zip?v=20261229",
+        "url": "downloads/AI-Soyuz.zip?v=20261229-no-close",
         "text": "↓ Скачать Windows · ZIP · 29.12.2026"
       }
     ],
     "images": [
       {
-        "src": "images/ai-soyuz-interface.png",
+        "src": "images/ai-soyuz-interface.png?v=20261229-no-close",
         "caption": "ИИ-Союз — интерфейс существующей EXE-сборки с чистым профилем и демонстрационными участниками, без личных чатов."
       }
     ],
