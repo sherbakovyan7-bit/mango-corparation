@@ -78,5 +78,25 @@
         "size": 10366215
       }
     ]
+  },
+  "project-28": {
+    "name": "Мягкий кадр / Soft Frame Studio 0.6",
+    "filename": "Soft-Frame-Studio-v0.6.exe",
+    "size": 132269528,
+    "sha256": "663c7c3f00080f08a8df116f7361f5c4997eb4087681b31d6b056cae095ec056",
+    "parts": [
+      {
+        "url": "downloads/project-28/part-01.bin",
+        "size": 50331648
+      },
+      {
+        "url": "downloads/project-28/part-02.bin",
+        "size": 50331648
+      },
+      {
+        "url": "downloads/project-28/part-03.bin",
+        "size": 31606232
+      }
+    ]
   }
 }
